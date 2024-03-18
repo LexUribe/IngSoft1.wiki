@@ -1,4 +1,4 @@
-![Clase UML](https://github.com/andresrodriguezmt/proyectoIngSoft1-G15/assets/91474146/e741408e-39b9-48ce-b031-588253cfb2ec)
+![image](https://github.com/LexUribe/IngSoft1/assets/112587672/0ac6e53d-6119-4a5f-9ad4-6cbe4bcb5c2f)
 
 ----------
 
