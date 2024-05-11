@@ -12,8 +12,17 @@
 
 ---------
 
-#### Diseño UML de la solución
+#### Diseño 
 
-* [Diseño UML de la solución](Diseño-UML-de-la-solución)
+* [Diagrama de casos de uso](Diagrama-de-casos-de-uso)
+* [Diagrama de clases](Diagrama-de-clases)
+* [Diagrama de secuencia](Diagrama-de-secuencia) 
+* [Diagrama entidad - relación](Diagrama-entidad-relación)
 
 ---------
+
+#### Flujo de trabajo
+
+* [Generalidades del repositorio](Generalidades-del-repositorio)
+---------
+
