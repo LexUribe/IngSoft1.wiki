@@ -1,4 +1,5 @@
-![image](https://github.com/LexUribe/IngSoft1/assets/112587672/0ac6e53d-6119-4a5f-9ad4-6cbe4bcb5c2f)
+## Andres Ramirez 
+![Clase UML (1)](https://github.com/andresrodriguezmt/proyectoIngSoft1-G15/assets/91474146/9cb9a644-0650-40cd-97fe-8c8aac490517)
 
 ----------
 
@@ -12,3 +13,9 @@
 | Reporte | Representa los reportes requeridos por el banco. |  | 
 | Descripcion-Reporte | Relaciona el reporte con una descripción del mismo. |  |  
 | Confirmacion-Cita | Representa el mensaje de confirmación de cita que llegara al correo electronico. |  | 
+
+----------
+## Alexander Uribe 
+
+![image](https://github.com/andresrodriguezmt/proyectoIngSoft1-G15/assets/112587672/f9c173de-2da1-45b6-96af-b658d024595c)
+
