@@ -4,7 +4,7 @@
 
 | Nombre del Repo | Ubicación (url / directorio) | Propósito |
 | ---------- | ---------- | ---------- |
-| proyectoIngSoft1-G15 | https://github.com/andresrodriguezmt/proyectoIngSoft1-G15.git | Almacenar la documentación y el código del aplicativo del Banco DINER para agendamiento de citas por parte de los clientes de la entidad. | 
+| proyectoIngSoft1-G15 | https://github.com/LexUribe/IngSoft1 | Almacenar la documentación y el código del aplicativo del Banco DINER para agendamiento de citas por parte de los clientes de la entidad. | 
 
 ## Ramas 
 
