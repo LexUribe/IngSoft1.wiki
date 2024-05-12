@@ -4,7 +4,7 @@
 
 | Nombre del Repo | Ubicación (url / directorio) | Propósito |
 | ---------- | ---------- | ---------- |
-| IngSoft1 | https://github.com/LexUribe/IngSoft1 | Almacenar la documentación y el código del aplicativo del Banco DINER para agendamiento de citas por parte de los clientes de la entidad. | 
+| IngSoft1 | https://github.com/LexUribe/IngSoft1.git | Almacenar la documentación y el código del aplicativo del Banco DINER para agendamiento de citas por parte de los clientes de la entidad. | 
 
 ## Ramas 
 
