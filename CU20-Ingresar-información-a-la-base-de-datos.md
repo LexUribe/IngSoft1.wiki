@@ -18,9 +18,9 @@
 ## Flujo
 | Actor | Sistema |
 | ------ | ----------- |
-| |1. Hace ingreso a la base de datos de las 3 sucursales que posee el banco.| 
+| |1. Hace ingreso a la base de datos de las 4 sucursales que posee el banco.| 
 | |2. Hace ingreso a la base de datos de los 3 servicios que posee cada sucursal.|
-| | 3. Hace ingreso a la base de datos de los 18 empleados que tiene el banco.|
+| | 3. Hace ingreso a la base de datos de los 24 empleados que tiene el banco.|
 | | 4. Hace ingreso a la base de datos de los 10 clientes que usaran los servicios del banco.| 
 
 
